@@ -51,6 +51,8 @@ nav:
     url: /
   - title: "Research"
     url: /research/
+  - title: "CMS"
+    url: /cms/
   - title: "Talks & Publications"
     url: /publications/
   - title: "CV"
@@ -61,6 +63,7 @@ nav:
 # ── Collections ────────────────────────────────────────
 # Add a talk: drop a new file in _talks/, front matter only, no layout needed.
 # Add a publication: same idea in _publications/.
+# Add a tutorial: drop a new file in _tutorials/; it is published under /cms/.
 collections:
   research:
     output: false
@@ -68,6 +71,9 @@ collections:
     output: false
   publications:
     output: false
+  tutorials:
+    output: true
+    permalink: /cms/:path/
 
 defaults:
   - scope:
@@ -85,6 +91,11 @@ defaults:
       type: "publications"
     values:
       layout: null
+  - scope:
+      path: ""
+      type: "tutorials"
+    values:
+      layout: "page"
   - scope:
       path: ""
     values:
