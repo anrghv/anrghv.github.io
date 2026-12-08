@@ -1,4 +1,13 @@
-# Installing a Grid Certificate on lxplus
+---
+title: "Installing a Grid Certificate on lxplus"
+eyebrow: "CMS · Tutorial"
+lead: "Convert a CERN Grid certificate from its bundled .p12 file into the PEM files that command-line tools expect, then create and inspect a VOMS proxy on lxplus."
+summary: "Set up a Grid certificate and a CMS VOMS proxy on lxplus, from .p12 to a working voms-proxy-init."
+description: "Step-by-step guide to installing a CERN Grid certificate on lxplus and creating a CMS VOMS proxy with voms-proxy-init."
+date: 2026-12-08
+og_type: article
+tags: ["Grid certificate", "lxplus", "VOMS"]
+---
 
 ## Background
 Your Certificate Authority (e.g. the [CERN Grid CA](https://ca.cern.ch/ca/)) issues a single `.p12` / `.pfx` file containing both the certificate and the private key. Web browsers can import it directly, but command-line tools need two separate PEM files:
